@@ -20,3 +20,7 @@ ultratrader-go/data/
 # Binance API credentials (never commit these)
 ultratrader-go/config/secrets/
 ultratrader-ui/node_modules/
+
+# Python bytecode (never track)
+*.pyc
+__pycache__/
